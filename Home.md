@@ -12,26 +12,25 @@ Anything not listed below is probably present, but only in a non-functional stub
 <none>
 
 ### Blocks
-MockRefinery
+* MockRefinery
 
 ### Interfaces
-MockInventoryOwner
+* MockInventoryOwner
 
 ### Supertypes
-MockFunctionalBlock
-MockFunctionalInventoryOwner
+* MockFunctionalBlock
+* MockFunctionalInventoryOwner
 
 ## Mocks with some work on them
 ### Base
-MockGridTerminalSystem
+* MockGridTerminalSystem
 
 ### Blocks
 <none>
 
 ### Interfaces
-MockInventory
-MockInventoryItem
+* MockInventory
+* MockInventoryItem
 
 ### Supertypes
-MockTerminalBlock
-
+* MockTerminalBlock
